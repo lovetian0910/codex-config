@@ -3,5 +3,4 @@
 !README.md
 !AGENTS.md
 !agents/
-!agents/sol-worker.toml
 !agents/luna-worker.toml
